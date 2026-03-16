@@ -1,0 +1,20 @@
+body {
+    margin-left: 30px;
+    padding: 20px;
+    background-color: rgb(127, 195, 255);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+img {
+    height: 300px;
+    width: 450px;
+    border-radius: 10px;
+}
+
+h1 {
+    text-decoration: underline;
+}
+
+h3 {
+    text-decoration: underline;
+}
